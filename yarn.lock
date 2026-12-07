@@ -857,6 +857,27 @@
   dependencies:
     "@tybys/wasm-util" "^0.10.3"
 
+"@ngrx/effects@^22.0.1":
+  version "22.0.1"
+  resolved "https://artifactory.spectrumtoolbox.com/artifactory/api/npm/npm/@ngrx/effects/-/effects-22.0.1.tgz#c488832049ccf082ae1232bea2ea1f84835aff72"
+  integrity sha512-SRI6Q04rJfrf/qUwphzoJU8IJsPAPzP0MmmXK5qbMUuZ24V1JbAyI5+c0bEVzIFMMOooAU7wkO6iuJg5TVjmsw==
+  dependencies:
+    tslib "^2.0.0"
+
+"@ngrx/store-devtools@^22.0.1":
+  version "22.0.1"
+  resolved "https://artifactory.spectrumtoolbox.com/artifactory/api/npm/npm/@ngrx/store-devtools/-/store-devtools-22.0.1.tgz#11d2edccf3ca03b2d3d3cf1fe380cff9f7723386"
+  integrity sha512-mnsz+k0+07dUvThTehbKvlV8lyVWRRy6GTQuo30EW+40PSBvUkdcqhb8u63K2zIdV43SjsZOWEjDSjMJJSCCmg==
+  dependencies:
+    tslib "^2.0.0"
+
+"@ngrx/store@^22.0.1":
+  version "22.0.1"
+  resolved "https://artifactory.spectrumtoolbox.com/artifactory/api/npm/npm/@ngrx/store/-/store-22.0.1.tgz#e28c1d0c41ceb660fc9457d7f4ef2b37b2c0f539"
+  integrity sha512-CWCqqG+qepatkH9HE4+a17x/uyU/sTDO75IQWEntJi0xGTeE++iZH/QUm4MWB7mmb43Y+PnwydI3515DzfINtg==
+  dependencies:
+    tslib "^2.0.0"
+
 "@oxc-parser/binding-android-arm-eabi@0.158.0":
   version "0.158.0"
   resolved "https://artifactory.spectrumtoolbox.com/artifactory/api/npm/npm/@oxc-parser/binding-android-arm-eabi/-/binding-android-arm-eabi-0.158.0.tgz#322bafc467fb6676c065d04a6f7e336d755aa6e4"
@@ -1288,20 +1309,20 @@
   resolved "https://artifactory.spectrumtoolbox.com/artifactory/api/npm/npm/@vitejs/plugin-basic-ssl/-/plugin-basic-ssl-2.3.0.tgz#f505b1c197d8cb4fd6e213a78847574ecc51e2f9"
   integrity sha512-bdyo8rB3NnQbikdMpHaML9Z1OZPBu6fFOBo+OtxsBlvMJtysWskmBcnbIDhUqgC8tcxNv/a+BcV5U+2nQMm1OQ==
 
-"@vitest/mocker@5.1.1":
-  version "5.1.1"
-  resolved "https://artifactory.spectrumtoolbox.com/artifactory/api/npm/npm/@vitest/mocker/-/mocker-5.1.1.tgz#47b7815458abceb17e3b12218a7868376e02db56"
-  integrity sha512-b2OgTB4+3ImWIVafXKazJXwLKwQxUNnix6b3xUvUTMh7RyXlrtzoxfZr8aEz9zkHOMAS4K5lu3TvFWoiVeVTQg==
+"@vitest/mocker@5.1.2":
+  version "5.1.2"
+  resolved "https://artifactory.spectrumtoolbox.com/artifactory/api/npm/npm/@vitest/mocker/-/mocker-5.1.2.tgz#64291cafcc659f3058d0ddbcf8f45837bc8e9c1a"
+  integrity sha512-UGc97wUIy0Ji2+9GxzHEJiOhiwkaukgE7VYcUNnjpX3sWnwQ8XogmNXX4WyOukxYgKb8Nh2XFa7KId0ZjpmVhQ==
   dependencies:
     "@jridgewell/trace-mapping" "0.3.31"
-    "@vitest/spy" "5.1.1"
+    "@vitest/spy" "5.1.2"
     estree-walker "^3.0.3"
     magic-string "^1.4.5"
 
-"@vitest/spy@5.1.1":
-  version "5.1.1"
-  resolved "https://artifactory.spectrumtoolbox.com/artifactory/api/npm/npm/@vitest/spy/-/spy-5.1.1.tgz#9bdbcaf0b0d60486a10a03c3ba5a752ec80b3ca9"
-  integrity sha512-6K8C6alQG1/Yc8/ZI22iJS7JEsxPdVzqtqDq+/xM4Z0mGVykemMVjLhqMy/q6/IHYG3kKD8hKSwRen/ZdyI9vQ==
+"@vitest/spy@5.1.2":
+  version "5.1.2"
+  resolved "https://artifactory.spectrumtoolbox.com/artifactory/api/npm/npm/@vitest/spy/-/spy-5.1.2.tgz#8b072c4c9981e180d67ea19edb234cc535362384"
+  integrity sha512-PQl0/3+p9GaY71+MHywN6oyHfLhVDD5kcbm7oNRldA2F0ExMU3S8RQdnpteJ9gFAdK5P6KCgE6LqCpUgy57KzA==
 
 "@yuku-toolchain/darwin-arm64@0.27.0":
   version "0.27.0"
@@ -2656,7 +2677,7 @@ tr46@^7.0.0:
   dependencies:
     punycode "^2.3.1"
 
-tslib@^2.1.0, tslib@^2.3.0, tslib@^2.4.0:
+tslib@^2.0.0, tslib@^2.1.0, tslib@^2.3.0, tslib@^2.4.0:
   version "2.9.1"
   resolved "https://artifactory.spectrumtoolbox.com/artifactory/api/npm/npm/tslib/-/tslib-2.9.1.tgz#8986213ba2f17f38ba39a7c43d0e565a9134ff5f"
   integrity sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==
@@ -2707,13 +2728,13 @@ vite@8.3.8:
   optionalDependencies:
     fsevents "~2.3.3"
 
-vitest@^5.0.0:
-  version "5.1.1"
-  resolved "https://artifactory.spectrumtoolbox.com/artifactory/api/npm/npm/vitest/-/vitest-5.1.1.tgz#6e823eba09e832ccdf85c00b9702e6eef9dab370"
-  integrity sha512-trVmzUFOSraCZcI3uZIMD5FqBh4atFkC/XuJP/IU7qtyQay0FCs3Ia+0QiQ2JJwGyWG/xrcBoJNel2+O7kEZ0g==
+vitest@^5.1.2:
+  version "5.1.2"
+  resolved "https://artifactory.spectrumtoolbox.com/artifactory/api/npm/npm/vitest/-/vitest-5.1.2.tgz#6c278dd79b716577cbf5a2de353e781712141fae"
+  integrity sha512-VIa2wXV208WraXUbzH+dQUrGcFpPuaiRA8HlhXS8R6/sy9cynw6OMqGj8fmAlH1hot7huTCtWUE14+FdXU3eLw==
   dependencies:
     "@types/chai" "^5.2.2"
-    "@vitest/mocker" "5.1.1"
+    "@vitest/mocker" "5.1.2"
     chai "^6.3.0"
     es-module-lexer "^2.3.2"
     expect-type "^1.4.0"
